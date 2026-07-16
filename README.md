@@ -16,8 +16,7 @@ Some ideas I'm interested in building into it:
 ## 🧠 Currently Learning
 
 - Data structures and algorithms
-- Cryptography
-- Data science and visualization
+- Applied Statistics and Probability 
 - Full-stack development
 - Git and GitHub workflow
 
